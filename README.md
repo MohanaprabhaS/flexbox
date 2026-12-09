@@ -848,6 +848,7 @@ export default App;
 
 ## OUTPUT
 ![alt text](mypo/1.1.png)
+![alt text](mypo/1.2.png)
 
 
 

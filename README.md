@@ -1,5 +1,5 @@
 # Ex02 flexbox
-## Date:
+## Date: 9.12.26
 
 ## AIM
 To create a commercial website using CSS Flexbox.

@@ -1,4 +1,4 @@
-# Ex02 flexbox
+## Ex02 flexbox
 ## Date: 9.12.26
 
 ## AIM
@@ -51,7 +51,7 @@ Deploy the website.
 Upload to GitHub Pages for free hosting.
 
 ## PROGRAM
-##App.css
+App.css
 ```
 
 * {
@@ -595,6 +595,7 @@ footer {
   }
 }
 ```
+
 App.jsx
 ```
 
